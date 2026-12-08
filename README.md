@@ -27,9 +27,9 @@ The script reads the bundled NetCDF test data in `tests/data/` and writes the re
 
 ## Run the tracker
 
-From the repository root, create `input/`, put your hourly NetCDF files there, and run `python script.py`. The script creates `output/` and writes the results there.
+Create `scripts/input/` and put your hourly NetCDF files there. Run `python scripts/script.py` from the repository root. The script creates `scripts/output/` and writes the results there.
 
-To use different locations, set `INPUT_DIR` and `OUTPUT_DIR` at the top of `script.py`.
+To use different locations, set `INPUT_DIR` and `OUTPUT_DIR` in [`scripts/script.py`](scripts/script.py).
 
 Use one NetCDF file per hour. Each file must contain `Tb` in kelvins, one time record for that hour, and one-dimensional latitude and longitude coordinates in degrees.
 
@@ -63,4 +63,4 @@ The code covers detection and tracking, not IMERG processing, the study's region
 
 Ramírez-Cardona, Á., Robledo, V., Rendón, Á.M., Henao, J.J., Hernández, K.S., Gómez-Ríos, S., Mejía, J.F., 2022. Algorithm for Tracking Convective Systems (ATRACKCS) (v1.0). Zenodo. [https://doi.org/10.5281/zenodo.7025990](https://doi.org/10.5281/zenodo.7025990)
 
-This modified version of ATRACKCS is licensed under the [GNU General Public Licen
+This modified version of ATRACKCS is licensed under the [GNU General Public License](LICENSE), version 3 or any later version. See [NOTICE.md](NOTICE.md) for upstream attribution and the dated description of modifications.
