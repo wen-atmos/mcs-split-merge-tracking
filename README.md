@@ -13,11 +13,21 @@ conda env create -f environment.yml
 conda activate mcs-split-merge-tracking
 ```
 
-If you already downloaded the repository, run the two Conda commands from its root. [`environment.yml`](environment.yml) installs Python 3.11 and the dependencies in `requirements.txt`.
+The `conda env create` command uses [`environment.yml`](environment.yml) to install Python 3.11 and the dependencies listed in `requirements.txt`. If you already downloaded the repository, run the two Conda commands from its root.
+
+## Verify the installation
+
+After activating the environment, run the test script from the repository root.
+
+```sh
+python tests/test.py
+```
+
+The script reads the bundled NetCDF test data in `tests/data/` and writes the results to `tests/output/`. With the default settings, the output CSV should contain two tracks, one split, and one merger.
 
 ## Run the tracker
 
-Place your hourly NetCDF files in `input/` and run `python script.py` from the repository root. The script reads the NetCDF files in that directory and writes results to `output/`.
+From the repository root, create `input/`, put your hourly NetCDF files there, and run `python script.py`. The script creates `output/` and writes the results there.
 
 To use different locations, set `INPUT_DIR` and `OUTPUT_DIR` at the top of `script.py`.
 
@@ -47,20 +57,10 @@ In the CSV, `parent_track_id` identifies the parent track of a split branch, `me
 
 The code covers detection and tracking, not IMERG processing, the study's regional event selection and family counts, or manuscript figure generation. Raw satellite files are not tracked in Git.
 
-## Verify the installation
-
-After installing the dependencies, run this command from the repository root.
-
-```sh
-python tests/test.py
-```
-
-The script reads the bundled NetCDF test data in `tests/data/` and writes the results to `tests/output/`. With the default settings, the output CSV should contain two tracks, one split, and one merger.
-
 ## Citation and license
 
 **Upstream software citation**
 
 Ramírez-Cardona, Á., Robledo, V., Rendón, Á.M., Henao, J.J., Hernández, K.S., Gómez-Ríos, S., Mejía, J.F., 2022. Algorithm for Tracking Convective Systems (ATRACKCS) (v1.0). Zenodo. [https://doi.org/10.5281/zenodo.7025990](https://doi.org/10.5281/zenodo.7025990)
 
-This modified version of ATRACKCS is licensed under the [GNU General Public License](LICENSE), version 3 or any later version. See [NOTICE.md](NOTICE.md) for upstream attribution and the dated description of modifications.
+This modified version of ATRACKCS is licensed under the [GNU General Public Licen
