@@ -1,0 +1,15 @@
+# Use Python 3.11 for the tested workflow.
+geopandas>=1.0
+joblib>=1.4
+netCDF4>=1.6.5
+networkx>=3.3
+numpy>=1.26
+# The tracker still uses the inplace API scheduled for removal in pandas 4.
+pandas>=2.2,<4
+psutil>=5.9
+pyproj>=3.6
+rioxarray>=0.16
+scipy>=1.12
+shapely>=2.0
+tqdm>=4.66
+xarray>=2024.7
