@@ -20,16 +20,16 @@ The `conda env create` command uses [`environment.yml`](environment.yml) to inst
 After activating the environment, run the test script from the repository root.
 
 ```sh
-python tests/test.py
+python test/test.py
 ```
 
-The script reads the bundled NetCDF test data in `tests/data/` and writes the results to `tests/output/`. With the default settings, the output CSV should contain two tracks, one split, and one merger.
+The script reads the bundled NetCDF test data in `test/data/` and writes the results to `test/output/`. With the default settings, the output CSV should contain two tracks, one split, and one merger.
 
 ## Run the tracker
 
-Create `scripts/input/` and put your hourly NetCDF files there. Run `python scripts/script.py` from the repository root. The script creates `scripts/output/` and writes the results there.
+Create `scripts/input/` and put your hourly NetCDF files there. Run `python scripts/scripts.py` from the repository root. The script creates `scripts/output/` and writes the results there.
 
-To use different locations, set `INPUT_DIR` and `OUTPUT_DIR` in [`scripts/script.py`](scripts/script.py).
+To use different locations, set `INPUT_DIR` and `OUTPUT_DIR` in [`scripts/scripts.py`](scripts/scripts.py).
 
 Use one NetCDF file per hour. Each file must contain `Tb` in kelvins, one time record for that hour, and one-dimensional latitude and longitude coordinates in degrees.
 
