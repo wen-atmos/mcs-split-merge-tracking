@@ -1,0 +1,29 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+
+# Local data and generated results
+/scripts/input/
+/scripts/output/
+/tests/output/
+resume_DeepConvection_*.csv
+*.nc
+*.nc4
+!/tests/data/synthetic_tb_20200701_*.nc
+*.pkl
+*.tmp
+
+# Local settings
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
