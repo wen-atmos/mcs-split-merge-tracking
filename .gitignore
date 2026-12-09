@@ -13,11 +13,11 @@ dist/
 # Local data and generated results
 /scripts/input/
 /scripts/output/
-/tests/output/
+/test/output/
 resume_DeepConvection_*.csv
 *.nc
 *.nc4
-!/tests/data/synthetic_tb_20200701_*.nc
+!/test/data/synthetic_tb_20200701_*.nc
 *.pkl
 *.tmp
 
