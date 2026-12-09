@@ -13,5 +13,5 @@ Documented on 2026-12-01:
 - `atrackcs/config.py`, `atrackcs/identify.py`: brightness-temperature-only detection, no precipitation classification, hourly NetCDF input, WGS84 hull area, geometric centroids, and Tb summaries; no polygons are produced for empty cold-cloud masks.
 - `atrackcs/tracking.py`: directed-graph candidate matching, mutual maximum-intersection track continuation, and recording of split and merger relationships.
 - `atrackcs/features.py`: track and cloud identifiers, motion calculation and CSV export.
-- `script.py`, `atrackcs/__init__.py`: simplified entry point and package exports.
-- `tests/data/` contains the hourly synthetic data, and `tests/test.py` runs the example.
+- `scripts/scripts.py`, `atrackcs/__init__.py`: simplified entry point and package exports.
+- `test/data/` contains the hourly synthetic data, and `test/test.py` runs the example.
